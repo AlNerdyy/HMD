@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Mother's Day 🌸</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      overflow:hidden;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(135deg,#ffd6e7,#fff4f7,#ffe8f0);
+      position:relative;
+    }
+
+    /* Floating flowers */
+    .flower{
+      position:absolute;
+      font-size:24px;
+      animation:float linear infinite;
+      opacity:0.8;
+      user-select:none;
+    }
+
+    @keyframes float{
+      0%{
+        transform:translateY(110vh) rotate(0deg);
+        opacity:0;
+      }
+
+      10%{
+        opacity:0.9;
+      }
+
+      100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+      }
+    }
+
+    /* Card */
+    .card{
+      width:90%;
+      max-width:380px;
+      padding:35px 28px;
+      background:rgba(255,255,255,0.3);
+      backdrop-filter:blur(12px);
+      border:1px solid rgba(255,255,255,0.4);
+      border-radius:28px;
+      text-align:center;
+      box-shadow:0 8px 30px rgba(0,0,0,0.12);
+      z-index:10;
+      animation:fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn{
+      from{
+        transform:translateY(30px);
+        opacity:0;
+      }
+      to{
+        transform:translateY(0);
+        opacity:1;
+      }
+    }
+
+    .title{
+      font-family:'Great Vibes',cursive;
+      font-size:3rem;
+      color:#ff4f8b;
+      margin-bottom:10px;
+    }
+
+    .subtitle{
+      color:#d6336c;
+      font-size:1rem;
+      margin-bottom:25px;
+      font-weight:500;
+    }
+
+    .message{
+      color:#5c4450;
+      line-height:1.8;
+      font-size:0.96rem;
+    }
+
+    .heart{
+      margin-top:22px;
+      font-size:2rem;
+      animation:pulse 1.5s infinite;
+    }
+
+    @keyframes pulse{
+      0%,100%{
+        transform:scale(1);
+      }
+      50%{
+        transform:scale(1.2);
+      }
+    }
+
+    .footer{
+      margin-top:20px;
+      font-size:0.9rem;
+      color:#8b5d6b;
+    }
+
+    /* Glow circles */
+    .glow{
+      position:absolute;
+      border-radius:50%;
+      filter:blur(60px);
+      opacity:0.35;
+      z-index:0;
+    }
+
+    .glow1{
+      width:200px;
+      height:200px;
+      background:#ff8fab;
+      top:-50px;
+      left:-50px;
+    }
+
+    .glow2{
+      width:240px;
+      height:240px;
+      background:#ffc2d1;
+      bottom:-80px;
+      right:-80px;
+    }
+
+    @media (max-width:480px){
+      .title{
+        font-size:2.5rem;
+      }
+
+      .message{
+        font-size:0.9rem;
+      }
+
+      .card{
+        padding:30px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="glow glow1"></div>
+  <div class="glow glow2"></div>
+
+  <!-- Animated Flowers -->
+  <div class="flower" style="left:5%; animation-duration:12s;">🌸</div>
+  <div class="flower" style="left:15%; animation-duration:16s; font-size:20px;">🌷</div>
+  <div class="flower" style="left:28%; animation-duration:14s;">🌺</div>
+  <div class="flower" style="left:40%; animation-duration:18s;">🌸</div>
+  <div class="flower" style="left:55%; animation-duration:13s;">🌼</div>
+  <div class="flower" style="left:70%; animation-duration:17s;">🌷</div>
+  <div class="flower" style="left:82%; animation-duration:15s;">🌹</div>
+  <div class="flower" style="left:92%; animation-duration:19s;">🌸</div>
+
+  <!-- Card -->
+  <div class="card">
+    <div class="title">Happy Mother's Day</div>
+
+    <div class="subtitle">
+      To one of the most amazing Moms 🌸
+    </div>
+
+    <div class="message">
+      Thank you for every sacrifice, every hug,
+      every comforting word, and every moment of love.
+      <br><br>
+      You one of the backbones of your family and the light
+      that makes every day brighter.
+      <br><br>
+      Today is for celebrating you and everything
+      that makes you so special.
+    </div>
+
+    <div class="heart">💖</div>
+
+    <div class="footer">
+      With love and sincerity
+    </div>
+  </div>
+
+</body>
+</html>
